@@ -1,5 +1,5 @@
 const observed = document.querySelectorAll('.section, .footer');
-document.querySelector('.hero h1').innerHTML = '데이터를 배우며<br>한 걸음씩<br>나아가고 있습니다.';
+document.querySelector('.hero h1').innerHTML = '안녕하세요,<br><span>유병우입니다.</span>';
 const experienceDetails = [
   '기상청 기상 데이터를 바탕으로 축산물 등급과 관계가 있을 수 있는 변수를 살펴보고, Python으로 데이터를 전처리·분석했습니다.',
   '데이터 이해, 데이터 분석 기획, 데이터 분석 영역의 기초 개념을 학습한 뒤 ADsP 자격을 취득했습니다.',
