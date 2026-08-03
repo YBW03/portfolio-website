@@ -1,0 +1,13 @@
+/* Content refinements: natural Korean typography and compact experience cards. */
+.hero h1 { font-size:clamp(42px,7vw,100px); letter-spacing:-.07em; line-height:1.12; }
+.section h2 { font-size:clamp(38px,6vw,92px); line-height:1.03; letter-spacing:-.065em; }
+.experience-cards { margin:65px auto 0; display:grid; grid-template-columns:1fr; gap:12px; max-width:900px; }
+.experience-card { min-height:0; padding:27px 30px; display:grid; grid-template-columns:150px 1fr auto; column-gap:24px; align-items:start; border:1px solid #4d514a; background:#171a17; cursor:pointer; transition:background .25s ease, border-color .25s ease, transform .25s ease; }
+.experience-card:hover, .experience-card:focus-visible, .experience-card.is-open { border-color:var(--lime); background:#1b2019; outline:none; }
+.experience-card:focus-visible { box-shadow:0 0 0 3px rgba(216,255,84,.3); }
+.experience-card.featured { background:linear-gradient(135deg,#27351e,#171a17); }
+.experience-card.quiet { background:#141614; color:#c0c4bc; }
+.experience-card h3 { margin:0 0 14px; font-size:clamp(26px,2.7vw,40px); line-height:1.15; letter-spacing:-.06em; }
+.experience-card p:not(.project-label) { margin:0; font-size:14px; line-height:1.7; color:#c7c9c2; }
+.experience-card .tags { margin-top:22px; }.card-trigger { align-self:center; display:flex; gap:13px; align-items:center; color:#c7c9c2; font:11px "DM Mono",monospace; letter-spacing:.05em; white-space:nowrap; }.card-trigger b { display:grid; place-items:center; width:25px; height:25px; border:1px solid #8e9488; border-radius:50%; color:var(--lime); font-size:18px; font-weight:400; transition:transform .25s ease; }.is-open .card-trigger b { transform:rotate(45deg); }.card-detail { grid-column:2 / 4; display:grid; grid-template-rows:0fr; transition:grid-template-rows .35s ease; }.card-detail > div { overflow:hidden; }.card-detail p { max-width:590px; margin:27px 0 3px !important; padding-top:24px; border-top:1px solid rgba(241,240,234,.18); color:var(--paper) !important; }.is-open .card-detail { grid-template-rows:1fr; }
+@media (max-width:700px) { .hero h1 { font-size:clamp(40px,12vw,58px); } .section h2 { font-size:clamp(36px,10vw,50px); } .experience-cards { margin-top:45px; } .experience-card { grid-template-columns:1fr auto; padding:24px 21px; } .experience-card .project-label { grid-column:1 / 3; margin-bottom:24px; } .experience-card h3 { grid-column:1; } .experience-card > p:not(.project-label), .experience-card .tags { grid-column:1 / 3; } .card-trigger { grid-column:2; grid-row:2; } .card-detail { grid-column:1 / 3; } }
